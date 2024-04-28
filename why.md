@@ -2,7 +2,7 @@ the reason i wanted to make this changed a bit through the fonting process. one 
 
 ![comparison between display and body text](https://github.com/cvni1981/linja-laso/blob/main/etc/display%2Bbody.png)
 
-most of the sp fonts out there make fantastic body fonts! coherent shapes and good spacing, but my biggest quibble was that. the vast majority of them, at least the ones i knew, are rounded. it looks better in the eye and are also easier to make: just make a line and give it thickness. but its not exactly visually striking. but but! when done well, rounded fonts can be. now though, i do know a bunch of other (non rounded!) sp fonts and they're nice.
+most of the sp fonts out there make fantastic body fonts! coherent shapes and good spacing, but my biggest quibble was that. the vast majority of them, at least the ones i knew, are rounded. it looks better in the eye and are also easier to make: just make a line and give it thickness. but its not exactly visually striking. but but! when done well, rounded fonts can be very interesting. now though, i do know a bunch of other (non rounded!) sp fonts and they're nice.
 
 <tangent>a tv channel here in Brazil called 'rede globo' has been using VAG Rounded and variations of it since 1976, and Hans Donner's colorful work really makes the simple rounded text pop. (but the font used for the wordmark until 2021 was Avant Garde, a super stylized, geometric font that i really enjoy)</tangent>
 
