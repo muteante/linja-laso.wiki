@@ -16,10 +16,10 @@ and i also think that, for display designs that are meant to catch your attentio
 
 but then. what is this font for
 
-now it's more to be the font i kinda always wanted to make, with some cool designs, but also with some attention to body text feel. also so i dont have to use linja pona, which is the only other font (i know) that has nice sharp edges and kinda geometric feel. but it also has problems with it being the very first sitelen pona font. illegible shapes especially on the pronouns and weird mechanics for stacking glyphs and cartouches that we've now got better ways of doing.
+now the reason i's more for it to be the font i kinda always wanted to make, with some cool designs, but also with some attention to body text feel. also so i dont have to use linja pona, which is the only other font (i know) that has nice sharp edges and kinda geometric feel. but it also has problems with it being the very first sitelen pona font. illegible shapes especially on the pronouns and weird mechanics for stacking glyphs and cartouches that we've now got better ways of doing.
 
 ![linja pona's crappy pronouns and cartouches](https://github.com/cvni1981/linja-laso/blob/main/etc/linja-pona.png)
 
-and another thing i wanted to make with this font is, simple and easy to construct,  with circles and lines and tangents. at most, ovals and spiro paths. all characters are also made within a 9x9 grid, with .25 subdivisions (sometimes .125) for more precise placement. it's not necessary that most of a font's designs are easily to draw with ruler and compass and a grid ([etienne robial my beloved](https://etiennerobial.com)) but it's a nice feature.
+and another thing i wanted to make with this font is, simple and easy to construct,  with circles and lines and tangents. at most, ovals and spiro paths. all characters are also made within a 9x9 grid, with .25 subdivisions (sometimes .125) for more precise placement. it's not necessary that most of a font's designs are easily to draw with ruler and compass and a grid ([etienne robial my beloved](https://etiennerobial.com)) but it's a really nice feature.
 
 ![esun glyph with the grid i used to make it](https://github.com/cvni1981/linja-laso/blob/main/etc/esun.png)
