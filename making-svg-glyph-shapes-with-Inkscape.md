@@ -224,6 +224,32 @@ And drag the point to where we want it to snap and touch the grid:
 Combine it with the rest of the glyph with `Ctrl++` and bam! Your hand now has a thumb.
 The length of the line, the steepness, where each end of the line is, these you can choose where they are! That's where the designing happens.
 
+### diagonal lines with horizontal ends (like emitters)
+
+sometimes, lines in my font are slanted, but they're by themselves. and i chop off their ends to make them horizontal, like the emmitters:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/f6d818d8-55d3-4c7e-9c7b-65fdb8db0ea7)
+
+i could just put the vertices at the grid points:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c3c0be11-c07a-4ab0-ac98-b6bf22c8e56b)
+
+but the line itself gets a bit thinner than 1u. in the suwi glyph, you can really tell:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/34a3480e-2cc7-46cd-947b-858058a084e5)
+
+so what i do is, what i showed: laying the rectangles on a line, with the pivot in a place so that it goes a little bit under where i'll chop it:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/3d31a1f3-66f0-4d14-998e-051b4e140f1b)
+
+add them together and chop them:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/fcda4d5b-3cbd-4dea-b97e-ef4dc49ef4a9)
+
+and then do some cleanup!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/49a0862f-5332-480b-9195-7e7c979b2c1e)
+
 But some other cases can be more clampicated.
 
 ### slanted rectangles based on a diagonal
@@ -477,7 +503,6 @@ though the only other thing about diagonal lines there is, i. literally forgot h
 if you can figure it out, pls let me know :3
 
 to-do:
-- slanted lines with horizontal ends like in a
 - spiro paths
 - dynamic offset
 - stacking glyphs
