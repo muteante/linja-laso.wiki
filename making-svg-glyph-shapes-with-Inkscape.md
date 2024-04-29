@@ -515,7 +515,8 @@ though the only other thing about diagonal lines there is, i. literally forgot h
 
 ![image](https://github.com/cvni1981/linja-laso/assets/85137836/da511651-2804-4055-9e16-6083d8b0bd43)
 
-if you can figure it out, pls let me know :3
+i probably just fiddled and finagled with it until the software rounded the numbers up so its technically perfect.
+if you can figure how to make this legitimately, pls let me know :3
 
 to-do:
 - spiro paths
