@@ -250,7 +250,22 @@ and then do some cleanup!
 
 ![image](https://github.com/cvni1981/linja-laso/assets/85137836/49a0862f-5332-480b-9195-7e7c979b2c1e)
 
-But some other cases can be more clampicated.
+### copy-pasting
+
+oh! and another important thing to know about fontmaking is to copy over or replicate similar shapes between glyphs, to make them more cohesive. in this font i did it by doing the same emmitters:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/3d190a37-d0bc-440a-aec4-03e0c7202436)
+
+the luka shape somewhat:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c5b2b8db-7547-4c9f-aee9-489a852be9d1)
+
+and the kule prisms:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/25e3495e-5990-49c7-8782-7cb301d21be9)
+
+that was to say: feel free to copy and paste stuff! makes your font look better.
+now back to more complicated diagonals.
 
 ### slanted rectangles based on a diagonal
 
