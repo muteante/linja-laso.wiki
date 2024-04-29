@@ -306,3 +306,177 @@ And do some more cleanup if necessary. always do the cleanup
 ![image](https://github.com/cvni1981/linja-laso/assets/85137836/fd35cf35-1179-45a1-9ef6-6901e2662677)
 
 there! phew
+
+### slanted rectangle tangent to a circle
+
+now with these things under our belt, we can make lines tangent to a circle stroke, so one leads perfectly to another!
+Here's my very favorite glyph from this font, the esun glyph:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/dc241d6c-57ff-4a44-b2ff-a0940e2293e9)
+
+Isn't it gorgeous...
+Here's the circles and 2 anchor points for the 'legs' of the esun:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/fb3541ae-4d28-4996-bdbe-27a94e23e80e)
+
+we'll make the helper lines touch the circles tangentially:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/437af4f6-cf19-4d4e-9b39-c2af98f99e15)
+
+rest the rectangles on the lines:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e31ac655-571c-4da7-a20c-e28a918f5ddd)
+
+convert the rectangles to paths and drag the ends where it goes over the tangent to the tangent:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/8aeef796-2cad-40b3-b503-67ce4823e8c0)
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/a028a544-4158-4cbb-802d-2a8ccf9b61d7)
+
+but now what about the middle line, the 'spine'? how will we connect 2 tangents to other tangents???
+
+### tangent to 2 circles (esun case)
+
+Here i added 2 other circles midway between the rings:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/f9f859c6-1147-4449-93ab-97c2be231c06)
+
+Effectively, we want something like this:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/8beefd55-a9ac-4a4e-8fdf-3c1d21596d18)
+
+tangent to the 2 middle rings and, therefore, making 90° angles.
+To make this, we draw a line between the centers of the circles:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/517fdb2e-f116-4287-b146-ad5c6427591e)
+
+then getting its **midpoint** by just duplicating the line exactly over itself and mirroring it or rotating by 90° (with a button right next to the mirroring one):
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c7c2e4fb-0185-453f-ac8b-fa6a44aea5d9)
+
+as it happens, the center of the line is also the center of the bounding square! also, this is a special case, i'll get to how to do this for any 2 circles later.
+Now, from this midpoint you can draw a tangent point to the circle:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/80e9140c-e764-40cc-99b4-e21913759128)
+
+make a triangle, rotate it 180° and bam, we have what we need!!!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/f608cfb8-5541-458f-9c43-a1a2b6aacdbb)
+
+now we can connect where this line intersects the inner circle, make it touch the other external circle tangentially:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/9072554a-c634-4f1d-9172-b9058e04737f)
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/bfb5f0d2-11c0-4fb5-a97b-8b1a18b85225)
+
+and we have our delightful little rectangle. so annoying
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e2a08083-cf3d-4bdf-a60d-3c3607e350ee)
+
+### tangent to 2 circles (generalized case)
+Here's the example i promised with 2 circles of different sizes and positions:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/3359b4ad-1e78-43ad-88f7-eede3a5c2b70)
+
+(the rings have the same thickness here. you could probably find a way to make it work with different thicknesses, but it's prob very despairful, and i dont need to do it anyways for this font that has equal width on all strokes)
+
+Here's the line connecting their centers:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/91172fc0-b393-4719-870a-b115b9324e8e)
+
+what we want, effectively, is this rectangle
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e6df68a4-8a7d-46e4-ba06-d5796e68576e)
+
+the two triangles here, since their angles are the same, the triangles are similar, so their sides are also proportional:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e5c33139-6bb0-4422-88a6-75c16986468e)
+
+Where D_total is the tangent we wanna find, divided into bits that are proportional to the radii, at the intersection point between the tangent line and the line connecting the circle centers. from this point we can get a line touching one circle tangentially, then the other like how we did with esun. so how do we get this point?
+
+here i've made 2 rectangles, with one of their sides being the radius of a circle:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/48958bf0-b26e-4f02-a7e5-1ec1ca2ee52b)
+
+so i connect them end to end:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/69a695a2-2cff-40fa-9b90-f406497f0d6a)
+
+select them both so i can move their combined rotation center to the center of a circle:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/d532bba8-b3d8-4180-8d2a-d9fed8787238)
+
+rotate them so they touch the line:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/df71212a-e3e7-4584-ab72-9704721beebf)
+
+and `Shift+Ctrl` scale it until the far corner of the rectangle touches the center of the other circle!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/bca7726f-be43-4cef-91f8-aeb30aa28064)
+
+now, the point we need is where the 2 rectangles meet!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/2de181f4-64f8-4a16-a89c-57c1b7067307)
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c778b23e-76af-429f-bec7-b7e5b3131c85)
+
+and there. phew.
+
+...hey we're still not done with esun!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e7c4e17c-e2eb-482a-bebf-1f598a25c18b)
+
+i mean you could call this done, but the circles still have a little bit that i wanna get rid of:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/0ece1466-9848-4c5c-a56d-8f5d39a22a4a)
+
+to do that, i grab my pen tool again, and connect these points, again zooming in and making ***sure*** i'm connecting the right points:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/17439ce2-ed1d-4639-a415-f1c5ceae0075)
+
+now all you need to do is subtract the triangle from the ring with `Ctrl+-` and boom!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/10c9f194-71ff-4331-b245-f241398d9a45)
+
+w- wait zoom in
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/d5bd4d54-a649-4c92-baf5-7cabe8171b41)
+
+WHAT
+...yeah even when the points **are** exactly where they should be, inkscape still. screws it up.
+the best one (i) can do is to drag the top one belonging to the circle down to the bottom one, which is where they should be, and merging them together.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/353045f4-97bf-4a28-9f1a-859bc9849832)
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/48a7ea3c-e405-414f-97a7-0d9ee70a2af5)
+
+and then the point appears at a completely different place and it doesnt line up. so, drag THAT back to the right place.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/151143bf-5e04-48ed-b5e7-62a364d585db)
+
+and then the shape isnt a circle anymore.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/d726fe6a-d535-4c68-9a8b-7cbf66139ffe)
+
+so add ANOTHER circle and subtract:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/413fa524-bad4-4b08-a347-866e65f7a11c)
+
+this makes a shape with vertices that literally make my skin crawl but. at least it looks like a circle.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/0137f707-a13b-48ed-90be-29be9bb87f58)
+
+now, duplicate it, mirror it vertically and horizontally and place it on the other intersection, `Ctrl++` add them all up, and done!!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/844fa8d8-435f-47b5-9af8-f5e9a6a82fb3)
+
+this glyph has it all: it's janky, it's beautiful, it's a geometry puzzle. i love this glyph
+
+though the only other thing about diagonal lines there is, i. literally forgot how i did the lines in ante fit the bounding box.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/da511651-2804-4055-9e16-6083d8b0bd43)
+
+if you can figure it out, pls let me know :3
+
+to-do:
+- spiro paths
+- dynamic offset
+- stacking glyphs
