@@ -477,6 +477,7 @@ though the only other thing about diagonal lines there is, i. literally forgot h
 if you can figure it out, pls let me know :3
 
 to-do:
+- slanted lines with horizontal ends like in a
 - spiro paths
 - dynamic offset
 - stacking glyphs
