@@ -579,7 +579,8 @@ yeah that point looks gross tbh. this is bc the corner angle is too small for in
 ![image](https://github.com/cvni1981/linja-laso/assets/85137836/6708b7c4-a1fb-4fad-a6e1-8c5203ab2922)
 
 and make the number here bigger, so that the point can be actually drawn.
-so this part takes some finagling until it looks decent (feel free to add more subdivisions to the grid if needed!):
+so this part takes some finagling until it looks decent (feel free to add more subdivisions to the grid if needed!).
+Also making sure the outlines dont overshoot the bounding square (this one does overshoot):
 
 ![image](https://github.com/cvni1981/linja-laso/assets/85137836/57c33669-4b91-4f8d-aa46-203a3652f364)
 
