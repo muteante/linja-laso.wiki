@@ -224,6 +224,16 @@ And drag the point to where we want it to snap and touch the grid:
 Combine it with the rest of the glyph with `Ctrl++` and bam! Your hand now has a thumb.
 The length of the line, the steepness, where each end of the line is, these you can choose where they are! That's where the designing happens.
 
+### cartouches
+
+now, if you wanna make a tp font, you have to have cartouches. it's how you write names. And like ive said before, theres space above and below for my cartouches. And making the start and ends is also easy, but something you should probably do is make the left ends of your cartouches pointy:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/88f452b2-eb3c-4f0e-a40d-d451ee5d1991)
+
+it's best to not make your cartouches *just exactly long enough* to touch bc that might make a gap. And it's also not good to make too much overlap or else you'll also be able to see it. So make the overlap pointy like this so it blends neatly into the earlier cartouches:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/694a755e-996c-4856-b52a-4c09e56dc73c)
+
 ### diagonal lines with horizontal ends (like emitters)
 
 sometimes, lines in my font are slanted, but they're by themselves. and i chop off their ends to make them horizontal, like the emmitters:
@@ -518,7 +528,115 @@ though the only other thing about diagonal lines there is, i. literally forgot h
 i probably just fiddled and finagled with it until the software rounded the numbers up so its technically perfect.
 if you can figure how to make this legitimately, pls let me know :3
 
-to-do:
-- spiro paths
-- dynamic offset
-- stacking glyphs
+## using spiro paths
+
+so, what about more complex curved shapes? I mean i technically *could* make pilin with only the methods ive shown before, but it'd be ludicrously painful to make.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c6320e06-b691-425d-ba14-f1cccf1d498b)
+
+so instead i use Spiro paths! To use them, select the ol' pen tool and check this curvy box:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/58b86df7-bdb9-4735-b482-2e72c1b5e753)
+
+now when you draw nodes, inkscape will automatically make a shape that is tangent to all the nodes:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/044db4fb-a7e2-41f5-8432-a57404a6c285)
+
+...although when you first draw it, the first segment is always straight:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/f9e60c80-a0fc-4602-8182-31a81eb4eb06)
+
+but then if you close the curve onto itself, it fixes it:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/347dd5d7-7aa9-43e5-84fb-d97f5f3be82f)
+
+ig thats just inkscape being jank. As you can see, the spiro tool is super useful if you wanna make a circle given 2 opposite points, or making the circle tangent to 3 points!
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/935f7522-8d2b-4db6-b401-8e691317b8cd)
+
+or, in this case, to make more complex shapes like pilin. i'd start connecting key points and being symmetrical:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/919dcc05-8302-466d-b3ac-1d6eb63e0d6f)
+
+though all the points are round, so select the pointy ones and click this button to make them corner nodes:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/e5260124-85ed-40e0-84ed-7275295f19a1)
+
+then move their handles so that they are corner nodes:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/6668024e-5b6c-4ebb-8f29-eed8aa611685)
+
+now, you can prob see how this is different from what we've been doing before; we're drawing the general outline of the shape instead of building it with circles and rectangles. to make it look right, go to the shape's Stroke Style and give it the right thickness (for me it was 40px)
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/0d187dc7-aa38-4518-ab5a-49b1c89825b2)
+
+and...
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/119da6a8-e436-4999-a5e2-da71b062c3b5)
+
+yeah that point looks gross tbh. this is bc the corner angle is too small for inkscape to draw it pointy, or it's not set to make pointy corners. To do that select these options:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/6708b7c4-a1fb-4fad-a6e1-8c5203ab2922)
+
+and make the number here bigger, so that the point can be actually drawn.
+so this part takes some finagling until it looks decent (feel free to add more subdivisions to the grid if needed!):
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/57c33669-4b91-4f8d-aa46-203a3652f364)
+
+so we have our shape now! And you *could* import this into fontforge, but this point could be better. so for that we convert this shape to a solid path by selecting Path > Stroke to Path (`Ctrl+Alt+C`):
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/7971ef57-8a22-494e-b2d6-404a92f7407f)
+
+so now we have plenty more control over the shape and can finagle with the point some more to make it look good:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/308254c6-2445-4bf4-978b-96fa65b95f42)
+
+and voilà! These are all the tools i used to make the main glyphs and cartouches and stuff. but.. what if you want **more**?
+
+## stacking glyphs
+
+so in toki pona, if you wanna save space, you can stack glyphs on top of each other like this:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/c67865a1-06dc-49ea-8a25-07e92abfc8c4)
+
+so, to do this you need to make a new *squished* version of all 120+ glyphs. yeah we're not done
+for my font, i decided to make the stacking glyphs 4.25u high, so there's a reasonable gap of .5u between them:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/ff8798c9-7c31-4285-82fe-e9e6011de63a)
+
+so you just have to do it again but now with these constraints. and for me, some glyphs like nasa and musi would look to crap if i compromised them to this height, so i didnt add them (for now at least?). But other than that you can be as creative as ever! But, now that everything is squished, circles can be kinda hard to do without making small. so let's use ellipses!
+to make the thickness right, we scale it down by 1u in each direction but only pressing `Shift` so it doesnt just scale evenly:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/81068c3a-2c8c-4378-bf0c-d25b6299ad96)
+
+but, with very extreme ellipses, this can look kinda bad, and the thickness doesnt look so even:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/ce5a7498-7bff-457a-8868-2f5b980ccd5a)
+
+so for that we have another tool under our sleeves:
+
+### ellipses with dynamic offset
+
+So, duplicate the ellipse so we have 2 identical ellipses on top of each other. select one of them and click Path > Dynamic Offset (`Ctrl+J`)!
+Now when you double click to edit, you'll only see one node:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/a3336997-2a32-499c-a092-f10fec519ec4)
+
+and if you drag that node you'll get exactly what we need, equal thickness! that's what dynamic offset does to any shape for that matter.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/a68c2c90-87da-4e22-a7f3-f475d9dd1356)
+
+though, as you can see it can make some pointy vertices, especially with high offsets:
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/aeac9ffb-5f1b-465e-831b-b1c1c553f4c4)
+
+and also, if you zoom in, if you just snap the offset node to a grid point, the shape will overshoot the grid a bit! 
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/8bc706cf-b01d-4d1b-b22c-76623da8a659)
+
+So you need to change the offset just a bit to make it just the right thickness.
+
+![image](https://github.com/cvni1981/linja-laso/assets/85137836/5d8d7827-16d5-431b-8d0c-f770868addeb)
+
+To do:
+- add scaled glyphs when i get to them in the font
